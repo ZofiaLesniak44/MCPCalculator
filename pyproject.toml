@@ -7,7 +7,10 @@ authors = [
     { name = "ZofiaLesniak44", email = "67827054+ZofiaLesniak44@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "fastapi>=0.166.0",
+    "uvicorn>=0.56.0",
+]
 
 [project.scripts]
 mcpcalculator = "mcpcalculator:main"
@@ -15,3 +18,8 @@ mcpcalculator = "mcpcalculator:main"
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
